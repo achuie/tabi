@@ -1,5 +1,5 @@
 project(
-  'tofi',
+  'tabi',
   'c',
   version: '0.9.1',
   license: 'MIT',
@@ -24,7 +24,7 @@ endif
 config_location = join_paths(
   get_option('sysconfdir'),
   'xdg',
-  'tofi'
+  'tabi'
 )
 
 install_data(
@@ -35,7 +35,7 @@ install_data(
 license_dir = join_paths(
   get_option('datadir'),
   'licenses',
-  'tofi'
+  'tabi'
 )
 
 install_data(
@@ -51,32 +51,32 @@ completion_location = join_paths(
 )
 
 install_data(
-  'completions/tofi',
+  'completions/tabi',
   install_dir: completion_location
 )
 
 install_symlink(
-  'tofi-run',
+  'tabi-run',
   install_dir: completion_location,
-  pointing_to: 'tofi',
+  pointing_to: 'tabi',
 )
 
 install_symlink(
-  'tofi-drun',
+  'tabi-drun',
   install_dir: completion_location,
-  pointing_to: 'tofi',
+  pointing_to: 'tabi',
 )
 
 install_symlink(
-  'tofi-run',
+  'tabi-run',
   install_dir: get_option('bindir'),
-  pointing_to: 'tofi',
+  pointing_to: 'tabi',
 )
 
 install_symlink(
-  'tofi-drun',
+  'tabi-drun',
   install_dir: get_option('bindir'),
-  pointing_to: 'tofi',
+  pointing_to: 'tabi',
 )
 
 add_project_arguments(
@@ -202,14 +202,14 @@ endforeach
 subdir('test')
 
 executable(
-  'tofi',
+  'tabi',
   files('src/main.c'), common_sources, wl_proto_src, wl_proto_headers,
   dependencies: [librt, libm, libfts, freetype, harfbuzz, cairo, pangocairo, wayland_client, xkbcommon, glib, gio_unix],
   install: true
 )
 
 executable(
-  'tofi-compgen',
+  'tabi-compgen',
   compgen_sources,
   dependencies: [glib],
   install: false
@@ -221,10 +221,10 @@ if scdoc.found()
   sh = find_program('sh')
   mandir = get_option('mandir')
 
-  output = 'tofi.1'
+  output = 'tabi.1'
   custom_target(
     output,
-    input: 'doc/tofi.1.scd',
+    input: 'doc/tabi.1.scd',
     output: output,
     command: [
       sh, '-c', '@0@ < @INPUT@ > @1@'.format(scdoc.full_path(), output)
@@ -234,22 +234,22 @@ if scdoc.found()
   )
 
   install_symlink(
-    'tofi-run.1',
+    'tabi-run.1',
     install_dir: '@0@/man1'.format(mandir),
-    pointing_to: 'tofi.1'
+    pointing_to: 'tabi.1'
   )
 
   install_symlink(
-    'tofi-drun.1',
+    'tabi-drun.1',
     install_dir: '@0@/man1'.format(mandir),
-    pointing_to: 'tofi.1'
+    pointing_to: 'tabi.1'
   )
 
 
-  output = 'tofi.5'
+  output = 'tabi.5'
   custom_target(
     output,
-    input: 'doc/tofi.5.scd',
+    input: 'doc/tabi.5.scd',
     output: output,
     command: [
       sh, '-c', '@0@ < @INPUT@ > @1@'.format(scdoc.full_path(), output)

@@ -2,9 +2,9 @@
 #define INPUT_H
 
 #include <xkbcommon/xkbcommon.h>
-#include "tofi.h"
+#include "tabi.h"
 
-void input_handle_keypress(struct tofi *tofi, xkb_keycode_t keycode);
-void input_refresh_results(struct tofi *tofi);
+void input_handle_keypress(struct tabi *tabi, xkb_keycode_t keycode);
+void input_refresh_results(struct tabi *tabi);
 
 #endif /* INPUT_H */

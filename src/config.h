@@ -1,11 +1,11 @@
-#ifndef TOFI_CONFIG_H
-#define TOFI_CONFIG_H
+#ifndef TABI_CONFIG_H
+#define TABI_CONFIG_H
 
 #include <stdbool.h>
-#include "tofi.h"
+#include "tabi.h"
 
-void config_load(struct tofi *tofi, const char *filename);
-bool config_apply(struct tofi *tofi, const char *option, const char *value);
-void config_fixup_values(struct tofi *tofi);
+void config_load(struct tabi *tabi, const char *filename);
+bool config_apply(struct tabi *tabi, const char *option, const char *value);
+void config_fixup_values(struct tabi *tabi);
 
-#endif /* TOFI_CONFIG_H */
+#endif /* TABI_CONFIG_H */

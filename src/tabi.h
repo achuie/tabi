@@ -1,5 +1,5 @@
-#ifndef TOFI_H
-#define TOFI_H
+#ifndef TABI_H
+#define TABI_H
 
 #include <stdbool.h>
 #include <stdint.h>
@@ -27,7 +27,7 @@ struct output_list_element {
 	int32_t transform;
 };
 
-struct tofi {
+struct tabi {
 	/* Wayland globals */
 	struct wl_display *wl_display;
 	struct wl_registry *wl_registry;
@@ -109,4 +109,4 @@ struct tofi {
 	char history_file[MAX_HISTORY_FILE_NAME_LEN];
 };
 
-#endif /* TOFI_H */
+#endif /* TABI_H */

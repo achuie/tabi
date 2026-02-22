@@ -18,7 +18,7 @@
 
 static const char *default_data_dir = ".local/share/";
 static const char *default_cache_dir = ".cache/";
-static const char *cache_basename = "tofi-drun";
+static const char *cache_basename = "tabi-drun";
 
 [[nodiscard("memory leaked")]]
 static char *get_cache_path() {

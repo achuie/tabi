@@ -18,10 +18,10 @@
 #define MAX_FONT_FEATURES_LENGTH 128
 #define MAX_FONT_VARIATIONS_LENGTH 128
 
-enum tofi_mode {
-	TOFI_MODE_PLAIN,
-	TOFI_MODE_RUN,
-	TOFI_MODE_DRUN
+enum tabi_mode {
+	TABI_MODE_PLAIN,
+	TABI_MODE_RUN,
+	TABI_MODE_DRUN
 };
 
 enum cursor_style {
@@ -96,7 +96,7 @@ struct entry {
 	uint32_t clip_height;
 
 	/* Options */
-	enum tofi_mode mode;
+	enum tabi_mode mode;
 	bool horizontal;
 	bool hide_input;
 	char hidden_character_utf8[6];

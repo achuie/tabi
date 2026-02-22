@@ -1,5 +1,5 @@
 {
-  description = "Build requirements for tofi";
+  description = "Build requirements for tabi";
 
   inputs.nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
 
@@ -11,7 +11,7 @@
     {
       packages = forAllSystems (pset: with pset; {
         default = pkgs.stdenv.mkDerivation rec {
-          pname = "tofi";
+          pname = "tabi";
           version = "0.9.1";
 
           src = ./.;

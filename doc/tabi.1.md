@@ -1,27 +1,27 @@
 ## NAME
 
-tofi - Tiny dynamic menu for Wayland, inspired by **rofi**(1) and
+tabi - Tiny dynamic menu for Wayland, inspired by **rofi**(1) and
 **dmenu**(1).
 
 ## SYNOPSIS
 
-**tofi** \[options...\]
+**tabi** \[options...\]
 
-**tofi-run** \[options...\]
+**tabi-run** \[options...\]
 
-**tofi-drun** \[options...\]
+**tabi-drun** \[options...\]
 
 ## DESCRIPTION
 
-**tofi** is a tiny dynamic menu for Wayland compositors supporting the
+**tabi** is a tiny dynamic menu for Wayland compositors supporting the
 layer-shell protocol. It reads newline-separated items from stdin, and
 displays a graphical selection menu. When a selection is made, it is
 printed to stdout.
 
-When invoked via the name **tofi-run**, **tofi** will not accept items
+When invoked via the name **tabi-run**, **tabi** will not accept items
 on stdin, instead presenting a list of executables in the user's \$PATH.
 
-When invoked via the name **tofi-drun**, **tofi** will not accept items
+When invoked via the name **tabi-drun**, **tabi** will not accept items
 on stdin, and will generate a list of applications from desktop files as
 described in the Desktop Entry Specification.
 
@@ -35,7 +35,7 @@ described in the Desktop Entry Specification.
 
 > Specify path to custom config file.
 
-All config file options described in **tofi**(5) are also accepted, in
+All config file options described in **tabi**(5) are also accepted, in
 the form **--key=value**.
 
 ## KEYS
@@ -80,39 +80,39 @@ the form **--key=value**.
 
 ## FILES
 
-*/etc/xdg/tofi/config*
+*/etc/xdg/tabi/config*
 
 > Example configuration file.
 
-*\$XDG_CONFIG_HOME/tofi/config*
+*\$XDG_CONFIG_HOME/tabi/config*
 
 > The default configuration file location.
 
-*\$XDG_CACHE_HOME/tofi-compgen*
+*\$XDG_CACHE_HOME/tabi-compgen*
 
 > Cached list of executables under \$PATH, regenerated as necessary.
 
-*\$XDG_CACHE_HOME/tofi-drun*
+*\$XDG_CACHE_HOME/tabi-drun*
 
 > Cached list of desktop applications, regenerated as necessary.
 
-*\$XDG_STATE_HOME/tofi-history*
+*\$XDG_STATE_HOME/tabi-history*
 
-> Numeric count of commands selected in **tofi-run**, to enable sorting
+> Numeric count of commands selected in **tabi-run**, to enable sorting
 > results by run count.
 
-*\$XDG_STATE_HOME/tofi-drun-history*
+*\$XDG_STATE_HOME/tabi-drun-history*
 
-> Numeric count of commands selected in **tofi-drun**, to enable sorting
+> Numeric count of commands selected in **tabi-drun**, to enable sorting
 > results by run count.
 
 ## EXIT STATUS
 
-**tofi** exits with one of the following values:
+**tabi** exits with one of the following values:
 
 0
 
-> Success; a selection was made, or **tofi** was invoked with the **-h**
+> Success; a selection was made, or **tabi** was invoked with the **-h**
 > option.
 
 1
@@ -125,4 +125,4 @@ Philip Jones \<<philj56@gmail.com>\>
 
 ## SEE ALSO
 
-**tofi**(5), **dmenu**(1), **rofi**(1)
+**tabi**(5), **dmenu**(1), **rofi**(1)

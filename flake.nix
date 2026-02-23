@@ -33,6 +33,8 @@
             wayland
             libxkbcommon
           ];
+
+          doCheck = true;
         };
       });
     };
